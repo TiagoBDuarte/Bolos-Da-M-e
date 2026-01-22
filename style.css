@@ -1,0 +1,136 @@
+/* =========================
+   RESET GLOBAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   CORPO
+========================= */
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background-color: #ffe6f0;
+    color: #5a0035;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER COM IMAGEM TOTAL
+========================= */
+header {
+    height: 320px;
+    background-image: url("img/bolo_titulo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+/* OVERLAY */
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 20, 147, 0.45);
+    z-index: 0;
+}
+
+/* TEXTO SOBRE A IMAGEM */
+header h1,
+header p {
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================
+   TÍTULO ESTILOSO + PULSANTE
+========================= */
+header h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 52px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    animation: pulsar 1.6s infinite ease-in-out;
+    text-shadow: 0 0 15px rgba(255,255,255,0.8);
+}
+
+/* SUBTÍTULO */
+header p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ANIMAÇÃO DO TÍTULO */
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.08);
+        opacity: 0.9;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* =========================
+   SEÇÕES DOS BOLOS
+========================= */
+section {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+/* TÍTULO DO BOLO */
+section h2 {
+    font-size: 30px;
+    color: #ff1493;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* IMAGEM DO BOLO */
+section img {
+    display: block;
+    width: 320px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+    border-radius: 16px;
+}
+
+/* TEXTO */
+section p {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* VALOR */
+section p strong {
+    color: #b3005e;
+    font-size: 20px;
+}
+
+/* =========================
+   RESPONSIVO
+=========================
